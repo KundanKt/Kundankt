@@ -6,13 +6,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ktkumar72/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00743D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/KundanKt">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-013C25?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:kundank204@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-kundank204%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-kundank204%40gmail.com-008344?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -57,9 +57,9 @@ flowchart TD
     N6 --> N7
     N7 -->|Pass| N8
     N7 -->|Low| N9
-    classDef stage0 fill:#153857,stroke:#64c6ff,color:#ffffff
-    classDef stage1 fill:#302956,stroke:#bca8ff,color:#ffffff
-    classDef stage2 fill:#07473f,stroke:#5de5d1,color:#ffffff
+    classDef stage0 fill:#06452c,stroke:#39bd74,color:#ffffff
+    classDef stage1 fill:#145639,stroke:#54bd7a,color:#ffffff
+    classDef stage2 fill:#00653a,stroke:#00713b,color:#ffffff
 ```
 
 For example, a search for “power loss” can surface a passage about “power dissipation.” BM25 rewards matching words. Dense retrieval finds similar meanings. Reciprocal rank fusion (RRF) combines the two rankings before reranking.
@@ -93,9 +93,9 @@ flowchart TD
     N5 --> N6
     N6 --> N7
     N6 --> N8
-    classDef stage0 fill:#153857,stroke:#64c6ff,color:#ffffff
-    classDef stage1 fill:#302956,stroke:#bca8ff,color:#ffffff
-    classDef stage2 fill:#07473f,stroke:#5de5d1,color:#ffffff
+    classDef stage0 fill:#06452c,stroke:#39bd74,color:#ffffff
+    classDef stage1 fill:#145639,stroke:#54bd7a,color:#ffffff
+    classDef stage2 fill:#00653a,stroke:#00713b,color:#ffffff
 ```
 
 Imagine asking “Find the latest quote” and then “What is the total for 12 units?” The first turn retrieves the quote. On the next turn, the supervisor can pass the saved unit price and the new quantity to a calculation tool.
@@ -122,9 +122,9 @@ flowchart TD
     N2 --> N4
     N3 --> N4
     N4 --> N5
-    classDef stage0 fill:#153857,stroke:#64c6ff,color:#ffffff
-    classDef stage1 fill:#302956,stroke:#bca8ff,color:#ffffff
-    classDef stage2 fill:#07473f,stroke:#5de5d1,color:#ffffff
+    classDef stage0 fill:#06452c,stroke:#39bd74,color:#ffffff
+    classDef stage1 fill:#145639,stroke:#54bd7a,color:#ffffff
+    classDef stage2 fill:#00653a,stroke:#00713b,color:#ffffff
 ```
 
 For example, a site engineer might ask “What measurements do I need to estimate plaster quantity?” The original question preserves the task. Retrieved construction references supply the context for the reply.
@@ -156,9 +156,9 @@ flowchart TD
     N4 --> N7
     N5 --> N7
     N6 --> N7
-    classDef stage0 fill:#153857,stroke:#64c6ff,color:#ffffff
-    classDef stage1 fill:#302956,stroke:#bca8ff,color:#ffffff
-    classDef stage2 fill:#07473f,stroke:#5de5d1,color:#ffffff
+    classDef stage0 fill:#06452c,stroke:#39bd74,color:#ffffff
+    classDef stage1 fill:#145639,stroke:#54bd7a,color:#ffffff
+    classDef stage2 fill:#00653a,stroke:#00713b,color:#ffffff
 ```
 
 For long inputs, I group related passages and remove irrelevant text. Prompt caching can also reuse repeated prefixes. For inference, I explore lower precision weights. For fine-tuning, LoRA trains small adapters, and QLoRA uses a quantized base model.
@@ -173,13 +173,13 @@ Python · PyTorch · FastAPI · LangGraph · LangChain · PostgreSQL · pgvector
 <summary>GitHub activity</summary>
 
 <div align="center">
-  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KundanKt&theme=tokyonight" alt="GitHub Profile Details" />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KundanKt&theme=vue" alt="GitHub Profile Details" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=KundanKt&theme=tokyonight&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KundanKt&theme=tokyonight" alt="GitHub Stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KundanKt&theme=tokyonight" alt="Top Languages" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=KundanKt&theme=vue&hide_border=true&background=FFFFFF&stroke=BEEDCD&ring=00733D&fire=00A858&currStreakLabel=00733D" alt="GitHub Streak" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KundanKt&theme=vue" alt="GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KundanKt&theme=vue" alt="Top Languages" />
 </div>
 
 </details>
