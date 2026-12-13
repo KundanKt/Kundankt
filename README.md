@@ -1,18 +1,9 @@
+<img width="100%" src="./paper-top.svg" alt="" />
+
 <div align="center">
+<h1>Kundan Kumar Thakur</h1>
+<strong>AI Software Engineer · Hybrid Search · Stateful AI Agents</strong>
 
-<!-- XML-Validated 3D Animated Waving Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=190&section=header&text=Kundan%20Kumar%20Thakur&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Software%20Engineer%20%7C%20Agentic%20and%20Hybrid%20RAG%20Architect&descAlignY=58&descSize=17" alt="Kundan Kumar Thakur" />
-
-<!-- Verified Animated Typing SVG -->
-<a href="https://github.com/KundanKt">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=780&height=50&lines=100%25+Docs-First+AI+Engineer+(Zero+Tutorial+Courses);No-LLM+PDF+Hybrid+Search+(BM25+%2B+Dense+Vectors+%2B+Visual+Proof);Stateful+Multi-Agent+Architectures+with+LangGraph+%2B+LangChain;Transformers+%7C+NLP+%7C+Model+and+Token+Optimization+(INT8+%2F+QLoRA);Shipping+Production+AI+Backends+with+Python+%2B+FastAPI" alt="Typing SVG" />
-</a>
-
-<p align="center">
-  <em>Final-Year B.Tech ECE Undergraduate @ Chaibasa Engineering College (JUT) — Architecting production-grade AI systems from official documentation and research papers.</em>
-</p>
-
-<!-- Contact & Profile Badges -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ktkumar72/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -27,163 +18,159 @@
 
 </div>
 
----
+I’m a final-year B.Tech student in Electronics and Communication Engineering at Chaibasa Engineering College (JUT). I learn independently by reading official documentation and research papers, then building systems to test what I’ve learned.
 
-## ⚡ Engineering DNA — Why I Build Without Courses
+My work focuses on two questions. Can people verify what an AI system returns? Can the system keep enough context to handle the next question?
 
-```yaml
-Name               : Kundan Kumar Thakur
-Role               : AI Software Engineer (Fresher) | Systems & Agentic Architect
-Education          : B.Tech in ECE (4th Year) — Chaibasa Engineering College (JUT)
-Learning Approach  : 100% Official Documentation, Specs & Research Papers (Zero Courses)
-Core Focus         : Hybrid Search (BM25 + Vectors), Stateful LangGraph Agents, RAG & Model Optimization
-Contact            : kundank204@gmail.com |
-```
+## Project guide
 
----
+1. [PDF hybrid search](#pdf-hybrid-search) — How can a reader verify a search result?
+2. [Stateful multi-agent assistant](#stateful-multi-agent-assistant) — How does a follow-up question keep its context?
+3. [SiteVaani](#sitevaani) — How can a site team ask a question from WhatsApp?
+4. [Model and token optimization lab](#model-and-token-optimization-lab) — Where does an AI workload spend memory and time?
 
-## 🛠️ 3D Technical Arsenal
+## PDF hybrid search
 
-<div align="center">
+**How can a reader verify a search result?**
 
-### Core Languages, Frameworks & Infrastructure
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,postgres,git,github,linux,vscode&perline=8&theme=dark" alt="3D Skill Icons" />
-</p>
-
-### AI, Agentic Orchestration, Retrieval & Optimization Stack
-<p align="center">
-  <img src="https://img.shields.io/badge/LangGraph-Stateful_Cycles-1C3C3C?style=for-the-badge&logo=langchain&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/LangChain-Agent_Pipelines-121212?style=for-the-badge&logo=langchain&logoColor=10B981" />
-  <img src="https://img.shields.io/badge/pgvector-HNSW_%26_Cosine-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Qdrant-Hybrid_RRF-DC2626?style=for-the-badge" />
-  <br/>
-  <img src="https://img.shields.io/badge/BM25_%2B_Dense_Vectors-Hybrid_Search-F59E0B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Transformers-Self--Attention_%26_NLP-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Model_Optimization-INT8_%7C_FP16_%7C_QLoRA-059669?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Token_Engineering-Semantic_Chunking_%26_Pruning-6366F1?style=for-the-badge" />
-</p>
-
-</div>
-
----
-
-## 🏗️ System Architectures (Visual Blueprints)
-
-### 1️⃣ Zero-LLM PDF Hybrid Search & Visual Proof Engine
-> **80%–90% Retrieval Precision · 0% Generative Hallucination · Verifiable Page Screenshot & Highlight Proof**
+I built a search engine that returns an exact passage, its page number and a highlighted image of the source. It uses an embedding model for search and extracts the answer directly from the PDF.
 
 ```mermaid
-flowchart LR
-    A["📄 PDF Upload (pypdfium2 150 DPI)"] --> B["📐 Spatial BBox + Token Chunker"]
-    B --> C["🔤 Sparse BM25 Lexical Index"]
-    B --> D["🧭 Dense Vector Embeddings (BGE-M3)"]
-    C --> E["⚡ Reciprocal Rank Fusion (RRF) + Reranker"]
-    D --> E
-    E --> F["🎯 Extractive QA + Confidence Gate (No-LLM)"]
-    F --> G["✅ Verifiable Output: Highlight + Screenshot + Page No."]
-
-    classDef ingestNode fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
-    classDef searchNode fill:#0f172a,stroke:#f59e0b,stroke-width:2px,color:#fef3c7
-    classDef fuseNode fill:#1e1b4b,stroke:#818cf8,stroke-width:2px,color:#e0e7ff
-    classDef proofNode fill:#064e3b,stroke:#10b981,stroke-width:2px,color:#ecfdf5
-
-    class A,B ingestNode
-    class C,D searchNode
-    class E,F fuseNode
-    class G proofNode
+flowchart TD
+    N0["PDF text + coordinates"]:::stage0
+    N1["Search query"]:::stage0
+    N2["Prepare chunks and query"]:::stage1
+    N3["BM25 keyword search"]:::stage1
+    N4["BGE-M3 via Qdrant"]:::stage1
+    N5["Fuse ranks with RRF"]:::stage1
+    N6["Rerank and extract text"]:::stage1
+    N7["Check confidence"]:::stage1
+    N8["Show source evidence"]:::stage2
+    N9["Below threshold"]:::stage2
+    N0 --> N2
+    N1 --> N2
+    N2 --> N3
+    N2 --> N4
+    N3 --> N5
+    N4 --> N5
+    N5 --> N6
+    N6 --> N7
+    N7 -->|Pass| N8
+    N7 -->|Low| N9
+    classDef stage0 fill:#153857,stroke:#64c6ff,color:#ffffff
+    classDef stage1 fill:#302956,stroke:#bca8ff,color:#ffffff
+    classDef stage2 fill:#07473f,stroke:#5de5d1,color:#ffffff
 ```
 
-### 2️⃣ Stateful Multi-Agent & Production RAG Architecture (`LangGraph`)
-> **Cyclic StateGraph · Conditional Routing · Custom Tool Loops · Checkpointed Memory**
+For example, a search for “power loss” can surface a passage about “power dissipation.” BM25 rewards matching words. Dense retrieval finds similar meanings. Reciprocal rank fusion (RRF) combines the two rankings before reranking.
+
+The source location comes from the stored page ID and text coordinates. I use pypdfium2 to render the page at 150 DPI and draw yellow boxes around the match. A reader can check the surrounding paragraph even if the selected passage misses the point.
+
+## Stateful multi-agent assistant
+
+**How does a follow-up question keep its context?**
+
+I use LangGraph to route requests between retrieval and Python tools. A thread ID connects each turn to its saved state, including messages, retrieved passages and tool results.
 
 ```mermaid
-flowchart LR
-    U["💬 User Turn + thread_id"] --> S["🧠 Supervisor Router (LangGraph StateGraph)"]
-    S -->|Retrieve Context| R["🔍 Hybrid Vector RAG (pgvector HNSW)"]
-    S -->|Invoke Tool| T["🛠️ Custom Python Tool Executor"]
-    R --> O["✂️ Context Packing + Token Optimization"]
-    T -->|Retry / Verify| S
-    T --> O
-    O --> M["💾 Checkpointed Memory + FastAPI Async Stream"]
-
-    classDef entryNode fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
-    classDef routerNode fill:#064e3b,stroke:#10b981,stroke-width:2px,color:#ecfdf5
-    classDef workerNode fill:#1e1b4b,stroke:#818cf8,stroke-width:2px,color:#e0e7ff
-    classDef outNode fill:#3b0764,stroke:#c084fc,stroke-width:2px,color:#faf5ff
-
-    class U entryNode
-    class S routerNode
-    class R,T,O workerNode
-    class M outNode
+flowchart TD
+    N0["Message + thread ID"]:::stage0
+    N1["Load thread state"]:::stage1
+    N2["LangGraph supervisor"]:::stage1
+    N3["Search with pgvector"]:::stage1
+    N4["Run a Python tool"]:::stage1
+    N5["Pack relevant context"]:::stage1
+    N6["Generate response"]:::stage1
+    N7["Save checkpoint"]:::stage2
+    N8["Stream via FastAPI"]:::stage2
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N2 --> N4
+    N3 --> N5
+    N4 --> N5
+    N4 -->|Retry| N2
+    N5 --> N6
+    N6 --> N7
+    N6 --> N8
+    classDef stage0 fill:#153857,stroke:#64c6ff,color:#ffffff
+    classDef stage1 fill:#302956,stroke:#bca8ff,color:#ffffff
+    classDef stage2 fill:#07473f,stroke:#5de5d1,color:#ffffff
 ```
 
----
+Imagine asking “Find the latest quote” and then “What is the total for 12 units?” The first turn retrieves the quote. On the next turn, the supervisor can pass the saved unit price and the new quantity to a calculation tool.
 
-## 🧩 Featured Production Systems
+The supervisor can review a tool result and retry. Context packing limits what goes into the model prompt, while the checkpoint keeps the thread history available for later turns.
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔍 1. No-LLM PDF Hybrid Search Engine</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/LLM_Used-0%25_(Pure_Retrieval)-10B981?style=flat-square" />
-        <img src="https://img.shields.io/badge/Relevance-80%25--90%25-0284C7?style=flat-square" />
-        <img src="https://img.shields.io/badge/Proof-BBox_Screenshot-F59E0B?style=flat-square" />
-      </p>
-      <p>
-        An ultra-fast, <b>zero-LLM document intelligence engine</b> designed to fetch <b>80%–90% relevant content</b> from uploaded PDFs with verifiable visual proof and zero hallucination.
-      </p>
-      <ul>
-        <li><b>Hybrid Retrieval:</b> Combines sparse <code>BM25</code> keyword search with dense vector retrieval (<code>BGE-M3</code> / <code>Qdrant</code>) via Reciprocal Rank Fusion (RRF).</li>
-        <li><b>Extractive QA Gate:</b> Isolates exact verbatim spans with a non-generative confidence threshold.</li>
-        <li><b>3-Fold Proof:</b> Returns <b>highlighted matching text</b>, <b>rendered 150 DPI page screenshot excerpts</b> with yellow bounding boxes, and <b>complete A-to-Z page numbers</b>.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🕸️ 2. Stateful Multi-Agent System</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Orchestration-LangGraph-1C3C3C?style=flat-square&logo=langchain" />
-        <img src="https://img.shields.io/badge/State-Cyclic_Graph-6366F1?style=flat-square" />
-        <img src="https://img.shields.io/badge/API-FastAPI-009688?style=flat-square&logo=fastapi" />
-      </p>
-      <p>
-        A branching, stateful multi-agent conversational architecture built with <b>LangGraph</b> and <b>LangChain</b> for complex multi-step reasoning.
-      </p>
-      <ul>
-        <li><b>Typed StateGraph:</b> Shared state schema tracking conversation history, retrieved documents, and tool outputs.</li>
-        <li><b>Conditional Edge Routing:</b> Supervisor node dynamically routes execution between specialized sub-agents and custom Python tools with self-correction loops.</li>
-        <li><b>Persistent Memory:</b> Thread-level checkpointing maintains context across long multi-turn sessions.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏗️ 3. SiteVaani — Construction AI Assistant</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Domain-Civil_%26_Construction-D97706?style=flat-square" />
-        <img src="https://img.shields.io/badge/Channel-WhatsApp_Webhooks-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
-      </p>
-      <p>
-        A domain-specific AI assistant for the construction industry that resolves on-site civil and material estimation queries over WhatsApp using FastAPI webhooks and domain-grounded RAG retrieval.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">⚙️ 4. Model & Token Optimization Lab</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Foundations-Transformers_%26_DL-EE4C2C?style=flat-square&logo=pytorch" />
-        <img src="https://img.shields.io/badge/Efficiency-INT8_%7C_LoRA_%7C_QLoRA-059669?style=flat-square" />
-      </p>
-      <p>
-        Hands-on engineering of Transformer self-attention mechanics, semantic token windowing, context compression, prompt caching, and <code>FP16</code>/<code>INT8</code>/<code>4-bit QLoRA</code> optimization built directly from official specs.
-      </p>
-    </td>
-  </tr>
-</table>
+## SiteVaani
 
----
+**How can a site team ask a question from WhatsApp?**
 
-## 📊 3D GitHub Telemetry & Analytics
+SiteVaani is a construction assistant for civil engineering and material estimation questions. A FastAPI webhook receives WhatsApp messages and passes them to a retrieval-augmented generation (RAG) workflow.
+
+```mermaid
+flowchart TD
+    N0["WhatsApp question"]:::stage0
+    N1["FastAPI webhook"]:::stage1
+    N2["Original question"]:::stage1
+    N3["Search civil references"]:::stage1
+    N4["Compose grounded reply"]:::stage1
+    N5["Reply on WhatsApp"]:::stage2
+    N0 --> N1
+    N1 --> N2
+    N1 --> N3
+    N2 --> N4
+    N3 --> N4
+    N4 --> N5
+    classDef stage0 fill:#153857,stroke:#64c6ff,color:#ffffff
+    classDef stage1 fill:#302956,stroke:#bca8ff,color:#ffffff
+    classDef stage2 fill:#07473f,stroke:#5de5d1,color:#ffffff
+```
+
+For example, a site engineer might ask “What measurements do I need to estimate plaster quantity?” The original question preserves the task. Retrieved construction references supply the context for the reply.
+
+The diagram shows where the two inputs meet. The messaging layer handles delivery, and the retrieval layer selects the material the assistant uses to answer.
+
+## Model and token optimization lab
+
+**Where does an AI workload spend memory and time?**
+
+I study Transformer self-attention in PyTorch and experiment with three ways to reduce resource use. Each changes a different part of the workload.
+
+```mermaid
+flowchart TD
+    N0["Choose a constraint"]:::stage0
+    N1["Prompt length"]:::stage1
+    N2["Model memory"]:::stage1
+    N3["Training memory"]:::stage1
+    N4["Chunk and prune"]:::stage1
+    N5["FP16 or INT8"]:::stage1
+    N6["LoRA or QLoRA"]:::stage1
+    N7["Compare with baseline"]:::stage2
+    N0 --> N1
+    N0 --> N2
+    N0 --> N3
+    N1 --> N4
+    N2 --> N5
+    N3 --> N6
+    N4 --> N7
+    N5 --> N7
+    N6 --> N7
+    classDef stage0 fill:#153857,stroke:#64c6ff,color:#ffffff
+    classDef stage1 fill:#302956,stroke:#bca8ff,color:#ffffff
+    classDef stage2 fill:#07473f,stroke:#5de5d1,color:#ffffff
+```
+
+For long inputs, I group related passages and remove irrelevant text. Prompt caching can also reuse repeated prefixes. For inference, I explore lower precision weights. For fine-tuning, LoRA trains small adapters, and QLoRA uses a quantized base model.
+
+A fair comparison uses the same test questions before and after each change. I would track input tokens, peak memory and latency alongside answer quality to see what each saving costs.
+
+## Tools I use
+
+Python · PyTorch · FastAPI · LangGraph · LangChain · PostgreSQL · pgvector (HNSW) · Qdrant · Git · Linux
+
+<details>
+<summary>GitHub activity</summary>
 
 <div align="center">
   <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KundanKt&theme=tokyonight" alt="GitHub Profile Details" />
@@ -195,5 +182,6 @@ flowchart LR
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KundanKt&theme=tokyonight" alt="Top Languages" />
 </div>
 
-<!-- XML-Validated 3D Animated Waving Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,100:0f172a&height=110&section=footer" alt="Footer Banner" />
+</details>
+
+<img width="100%" src="./paper-bottom.svg" alt="" />
